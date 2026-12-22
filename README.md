@@ -21,6 +21,9 @@ API, UI, and framework practice in one place. Each project has a short README: w
 ### [SDET Java Interview Questions](https://github.com/mail-adila/SDET_Java_Questions)
 Java solutions to common SDET coding questions, implemented from scratch: sorting, binary search, HashMap problems, stack implementation, string manipulation, and more.
 
+### Harvard CS50P — Introduction to Programming with Python
+Problem sets and final project in Python: functions, unit testing with pytest, file I/O, regular expressions, and object-oriented programming. A deliberate deepening of the Python I use for API test automation.
+
 ## Tools I work with
 Python · Java · Selenium · TestNG · Appium · Postman · REST APIs · SQL · Git · Jenkins · JIRA
 
